@@ -1,11 +1,9 @@
 # Serverless Log
 
-> [!WARNING]
-> This repository should not be used for new logs.
-> New logs should be built using the [tlog-tiles](https://c2sp.org/tlog-tiles) API,
-> which is slightly different than the layout used by this repository.
-> We recommend using [Tessera](https://github.com/transparency-dev/tessera) with
-> the POSIX driver for anyone that would have otherwise used this repo.
+> [!CAUTION]
+> **This repository is sunsetting and will be archived in early 2027.** It is no longer actively maintained and must not be used for new logs.
+>
+> New logs must use the C2SP [tlog-tiles](https://c2sp.org/tlog-tiles) API via **[Tessera](https://github.com/transparency-dev/tessera)** ([POSIX](https://github.com/transparency-dev/tessera/tree/main/storage/posix), [GCP](https://github.com/transparency-dev/tessera/tree/main/storage/gcp), or [AWS](https://github.com/transparency-dev/tessera/tree/main/storage/aws) storage drivers).
 
 This is some experimental tooling which allows for the maintenance and querying
 of a log represented by tiles & files. These tools are built upon components
